@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="تجارة السيارات وقطع الغيار وخدمات السيارات. تواصل معنا للاستفسار عن المنتجات والخدمات.">
+  <title>REALAGENT96 | تجارة السيارات وقطع الغيار</title>
+  <style>
+    :root {
+      --ink: #171717;
+      --muted: #6b6b6b;
+      --gold: #c6a45b;
+      --cream: #f7f5ef;
+      --white: #fff;
+      --line: #e8e3d8;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Tahoma, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.8;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      background: #111;
+      color: #eee;
+      padding: 10px 6%;
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    header {
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--line);
+      padding: 16px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .brand { font-size: 21px; font-weight: 800; letter-spacing: .5px; }
+    .brand span { color: var(--gold); }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 14px; }
+    nav a:hover { color: #a17d32; }
+    .hero {
+      min-height: 510px;
+      padding: 85px 8%;
+      color: white;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.58)),
+        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85") center/cover;
+      display: flex;
+      align-items: center;
+    }
+    .hero-inner { max-width: 720px; }
+    .eyebrow { color: #e5c77f; font-weight: bold; letter-spacing: 1px; }
+    h1 { font-size: clamp(34px, 5vw, 58px); line-height: 1.35; margin: 12px 0; }
+    .hero p { color: #eee; font-size: 18px; max-width: 620px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn {
+      display: inline-block;
+      padding: 11px 23px;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: .2s;
+    }
+    .btn-gold { background: var(--gold); color: #171717; }
+    .btn-outline { border: 1px solid #eee; color: white; }
+    .btn:hover { transform: translateY(-2px); }
+    section { padding: 70px 7%; }
+    .section-head { text-align: center; margin-bottom: 35px; }
+    .section-head small { color: #a17d32; font-weight: bold; }
+    h2 { margin: 5px 0; font-size: 32px; }
+    .section-head p { color: var(--muted); margin: 5px auto; max-width: 650px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 25px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.035);
+    }
+    .symbol {
+      width: 52px; height: 52px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: #f3ead6; color: #8d6b29; font-size: 24px;
+      margin-bottom: 12px;
+    }
+    .card h3 { margin: 5px 0; font-size: 20px; }
+    .card p { color: var(--muted); margin: 5px 0 0; }
+    .about {
+      background: #171717;
+      color: white;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 45px;
+      align-items: center;
+    }
+    .about p { color: #ddd; }
+    .about-panel {
+      border: 1px solid #5b4a2a;
+      background: linear-gradient(145deg, #26231d, #111);
+      border-radius: 10px;
+      padding: 35px;
+      text-align: center;
+    }
+    .about-panel strong { color: #e5c77f; font-size: 24px; }
+    .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      max-width: 950px;
+      margin: auto;
+    }
+    .contact-card { background: white; padding: 25px; border: 1px solid var(--line); border-radius: 9px; }
+    .contact-card p { color: var(--muted); }
+    footer {
+      background: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 25px 6%;
+      font-size: 13px;
+    }
+    .whatsapp-float {
+      position: fixed; bottom: 20px; left: 20px;
+      background: #168b50; color: white;
+      padding: 12px 18px; border-radius: 30px;
+      box-shadow: 0 5px 18px #0003; z-index: 20; font-weight: bold;
+    }
+    @media (max-width: 760px) {
+      header { align-items: flex-start; flex-direction: column; }
+      nav { gap: 12px; }
+      .grid { grid-template-columns: 1fr; }
+      .about, .contact-wrap { grid-template-columns: 1fr; }
+      .hero { min-height: 470px; padding: 65px 7%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>الجودة والثقة في خدمتكم</span>
+    <span>للاستفسارات: ‎+966 57 989 8290</span>
+  </div>
+
+  <header>
+    <a class="brand" href="#home">REALAGENT<span>96</span></a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#home">الرئيسية</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#about">من نحن</a>
+      <a href="#contact">اتصل بنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">REALAGENT96</div>
+        <h1>تجارة السيارات وقطع الغيار</h1>
+        <p>نقدم لكم خدمات ومنتجات السيارات، مع اهتمام بالجودة والاحترافية ورضا العملاء.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="#services">اكتشف خدماتنا</a>
+          <a class="btn btn-outline" href="https://wa.me/966579898290" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-head">
+        <small>ماذا نقدم؟</small>
+        <h2>خدماتنا</h2>
+        <p>تواصل معنا لمعرفة التوفر والتفاصيل والأسعار.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="symbol">🚘</div>
+          <h3>تجارة السيارات</h3>
+          <p>استفسر عن السيارات المتاحة وتفاصيلها.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">⚙️</div>
+          <h3>قطع غيار السيارات</h3>
+          <p>اسأل عن قطع الغيار المناسبة لسيارتك ومدى توفرها.</p>
+        </article>
+        <article class="card">
+          <div class="symbol">🛠️</div>
+          <h3>خدمات السيارات</h3>
+          <p>تواصل معنا للاستفسار عن خدمات السيارات المتاحة.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <small style="color:#e5c77f;font-weight:bold">من نحن</small>
+        <h2>الثقة أساس تعاملنا</h2>
+        <p>نحن متخصصون في تجارة السيارات وقطع الغيار، ونسعى إلى تقديم منتجات وخدمات تلبي احتياجات العملاء. نحرص على التواصل الواضح والاهتمام بجودة الخدمة.</p>
+        <a class="btn btn-gold" href="https://wa.me/966579898290" target="_blank" rel="noopener">راسلنا الآن</a>
+      </div>
+      <div class="about-panel">
+        <strong>REALAGENT96</strong>
+        <p>الجودة · الاحترافية · الثقة</p>
+        <p>نسعد بخدمتكم والإجابة عن استفساراتكم.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-head">
+        <small>نحن هنا لخدمتكم</small>
+        <h2>تواصل معنا</h2>
+        <p>يسعدنا استقبال استفساراتكم عبر واتساب أو الهاتف.</p>
+      </div>
+      <div class="contact-wrap">
+        <div class="contact-card">
+          <h3>واتساب / الهاتف</h3>
+          <p dir="ltr" style="text-align:right">+966 57 989 8290</p>
+          <a class="btn btn-gold" href="https://wa.me/966579898290" target="_blank" rel="noopener">بدء المحادثة</a>
+        </div>
+        <div class="contact-card">
+          <h3>ساعات العمل</h3>
+          <p>يرجى التواصل معنا للتأكد من أوقات العمل وتوفر المنتجات والخدمات.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" href="https://wa.me/966579898290" target="_blank" rel="noopener">واتساب</a>
+  <footer>© 2026 REALAGENT96 — جميع الحقوق محفوظة</footer>
+</body>
+</html>
